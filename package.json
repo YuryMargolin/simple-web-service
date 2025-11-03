@@ -1,0 +1,17 @@
+{
+  "name": "05-simple-web-service",
+  "version": "0.0.1",
+  "description": "Node js http server",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "cross-env PORT=8000 node http-text.js"
+  },
+  "keywords": [],
+  "author": "yury",
+  "license": "ISC",
+  "dependencies": {
+    "cross-env": "^10.1.0",
+    "dotenv": "^17.2.3"
+  }
+}
