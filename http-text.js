@@ -9,13 +9,13 @@ const server = http.createServer((req, res) => {
     if (req.url === '/user') {
         res.write('<h1>Hello User</h1>');
     }
-    if (req.url === `/user=${parameterName}`) {
+    if (req.url === `/?name=${parameterName}`) {
         res.write(`<h1>Hello ${parameterName}</h1>`);
     }
     if (req.url === '/group') {
         res.write('<h1>Hello Group</h1>');
     }
-    if (req.url === `/group=${parameterName}`) {
+    if (req.url === `/?group=${parameterName}`) {
         res.write(`<h1>Hello ${parameterName}</h1>`);
     }
     res.end();
